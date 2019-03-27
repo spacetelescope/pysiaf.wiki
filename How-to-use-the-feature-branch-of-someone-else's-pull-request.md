@@ -7,3 +7,5 @@ When reviewing pull requests, it can be helpful or necessary to run the respecti
 `git checkout --track coworker/branchname`
 
 (see https://stackoverflow.com/questions/5884784/how-to-pull-remote-branch-from-somebody-elses-repo)
+
+Note that the same can easily be accomplished with a few clicks using git clients like sourcetree as well.
